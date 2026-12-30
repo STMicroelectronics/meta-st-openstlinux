@@ -12,7 +12,7 @@
 
 touch $1
 
-for f in /sys/class/mmc_host/mmc*/mmc*\:*/mmcblk?rmpb; do
+for f in /sys/class/mmc_host/mmc*/mmc*\:*/mmcblk?rpmb; do
   [ "$CID" ] && { echo $0: Multiple eMMC devices found, not chosing one automatically >&2; exit 2; }
   # POSIX shells don't expand globbing patterns that match no file
   [ -e $f ] || exit 0
